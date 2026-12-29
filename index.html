@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De Hanami Homestay Cirebon — Private House &amp; Direct Booking</title>
+  <meta name="description" content="Demo website booking langsung De Hanami Homestay Cirebon (Bondol, Setrayasa, Sapphire). Sewa rumah penuh untuk keluarga & rombongan tanpa potongan komisi OTA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-bar" id="demoBar">
+    <span><strong>Konsep Demo Website</strong> untuk De Hanami Homestay Cirebon — Foto, cabang &amp; tarif bersifat ilustrasi.</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a href="#beranda" class="crest-brand" aria-label="De Hanami Homestay Cirebon">
+      <span class="crest-wordmark">DE HANAMI</span>
+      <span class="crest-sub">HOMESTAY CIREBON</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda" aria-label="Sorotan De Hanami Homestay Cirebon">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active" style="background-image: url('assets/hero.jpg');" data-caption="DE HANAMI HOMESTAY CIREBON" data-title="Your Private Home"></div>
+        <div class="hero-slide" style="background-image: url('assets/room-deluxe.jpg');" data-caption="BONDOL • SETRAYASA • SAPPHIRE" data-title="3 Cabang Strategis"></div>
+        <div class="hero-slide" style="background-image: url('assets/cafe-courtyard.jpg');" data-caption="DIRECT BOOKING • NO OTA FEE" data-title="Together in Comfort"></div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Slide sebelumnya"><span></span></button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Slide berikutnya"><span></span></button>
+
+      <div class="hero-center">
+        <h1 class="hero-title" id="heroTitle">Your Private<br />Home</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scroll-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <p class="hero-meta">
+          <strong id="heroCounter">1 / 3</strong>
+          <span class="sep"></span>
+          <span id="heroCaption">DE HANAMI HOMESTAY CIREBON</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="mosaic-grid" id="kamar" aria-label="Pilihan Cabang De Hanami">
+      <article class="mosaic-tile select-room" data-room="De Hanami Bondol (Harjamukti)" data-price="950000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/hero.jpg'); background-position: 40% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">CABANG 01</span><h2>BONDOL</h2></div>
+            <p class="tile-subtitle">Jl. Bondol 1 No. 45<br />Harjamukti</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Private house luas untuk keluarga besar atau rombongan. Ruang tamu lega, dapur pribadi &amp; parkir aman. Ilustrasi mulai Rp 950.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="De Hanami Setrayasa (Kejaksan)" data-price="1050000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">CABANG 02</span><h2>SETRAYASA</h2></div>
+            <p class="tile-subtitle">Jl. Setrayasa Raya No. 4<br />Kejaksan</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Lokasi strategis dekat pusat Kota Cirebon untuk acara keluarga, wisuda, atau rombongan bisnis. Ilustrasi mulai Rp 1.050.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile select-room" data-room="De Hanami Sapphire (Kesambi)" data-price="1100000" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/room-deluxe.jpg'); background-position: 75% 70%;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">CABANG 03</span><h2>SAPPHIRE</h2></div>
+            <p class="tile-subtitle">Kawasan Kesambi<br />Kota Cirebon</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Pilihan bersih dan modern di kawasan tenang Kesambi untuk menginap bersama tanpa potongan komisi OTA. Ilustrasi mulai Rp 1.100.000/malam.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="mosaic-tile scroll-to-section" data-target="reservasi" tabindex="0" role="button">
+        <div class="tile-bg" style="background-image: url('assets/cafe-courtyard.jpg'); background-position: center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group"><span class="tile-kicker">DIRECT BOOKING</span><h2>NO OTA FEE</h2></div>
+            <p class="tile-subtitle">Hemat Komisi<br />Rombongan Besar</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">Sewa satu rumah penuh langsung ke pengelola — bebas biaya aplikasi pihak ketiga dan lebih mudah koordinasi jumlah tamu.</p>
+            <span class="tile-circle-btn" aria-hidden="true"><svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg></span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="philosophy" id="suasana" aria-label="Tentang De Hanami Homestay">
+      <figure class="float-img f-top-left" data-speed="0.06"><img src="assets/hero.jpg" alt="Homestay keluarga Cirebon" loading="lazy" /></figure>
+      <figure class="float-img f-top-right" data-speed="-0.05"><img src="assets/cafe-courtyard.jpg" alt="Suasana santai keluarga" loading="lazy" /></figure>
+      <figure class="float-img f-mid-left" data-speed="0.04"><img src="assets/room-deluxe.jpg" alt="Kamar nyaman bersih" loading="lazy" /></figure>
+      <figure class="float-img f-mid-right" data-speed="-0.06"><img src="assets/hero.jpg" alt="Eksterior hangat sore hari" loading="lazy" style="object-position: 80% 70%;" /></figure>
+      <figure class="float-img f-bot-left" data-speed="0.05"><img src="assets/cafe-courtyard.jpg" alt="Sudut tenang" loading="lazy" style="object-position: left bottom;" /></figure>
+      <figure class="float-img f-bot-right" data-speed="-0.04"><img src="assets/room-deluxe.jpg" alt="Ruang istirahat keluarga" loading="lazy" style="object-position: right top;" /></figure>
+
+      <div class="philosophy-content">
+        <span class="dot-mark" aria-hidden="true"></span>
+        <p>Dengan 3 cabang strategis di Harjamukti, Kejaksan, dan Kesambi,<br />De Hanami Homestay Cirebon siap menyambut liburan keluarga &amp; rombongan Anda.</p>
+        <p>Konsep sewa satu rumah penuh memberikan privasi maksimal,<br />ruang keluarga luas, dapur pribadi, dan kehangatan selayaknya di rumah sendiri.</p>
+        <p>Melalui website resmi ini, tamu dapat memilih cabang dan mengirim jadwal booking<br />langsung ke pengelola tanpa potongan komisi OTA.</p>
+        <div class="dot-row" aria-hidden="true"><span></span><span></span></div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="reservasi">
+      <div class="container">
+        <div class="section-head center">
+          <span class="kicker">Direct Reservation</span>
+          <h2>Cek Ketersediaan 3 Cabang</h2>
+          <p>Pilih cabang De Hanami dan tanggal menginap Anda. Ringkasan otomatis akan siap dikirim ke WhatsApp pengelola.</p>
+        </div>
+
+        <div class="booking-shell">
+          <div class="booking-summary">
+            <span class="summary-kicker">Ringkasan Estimasi</span>
+            <div class="summary-row"><span>Cabang Pilihan</span><strong id="sumRoom">De Hanami Bondol (Harjamukti)</strong></div>
+            <div class="summary-row"><span>Durasi Menginap</span><strong id="sumNights">1 malam</strong></div>
+            <div class="summary-row"><span>Jumlah Unit</span><strong id="sumRooms">1 unit</strong></div>
+            <div class="summary-divider"></div>
+            <div class="summary-row total"><span>Estimasi Total</span><strong id="sumTotal">Rp 950.000</strong></div>
+            <p class="saving-hint" id="sumSaving">Estimasi hemat ±Rp 167.647 dibanding tarif OTA (ilustrasi 15%)</p>
+            <p class="demo-disclaimer">*Foto, tarif &amp; nomor WA pada demo bersifat ilustrasi dan siap disesuaikan dengan data asli De Hanami Homestay.</p>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <label>Pilih Cabang
+                <select id="roomSelect" name="room">
+                  <option value="De Hanami Bondol (Harjamukti)" data-price="950000" selected>De Hanami Bondol (Harjamukti) — Rp 950.000/malam</option>
+                  <option value="De Hanami Setrayasa (Kejaksan)" data-price="1050000">De Hanami Setrayasa (Kejaksan) — Rp 1.050.000/malam</option>
+                  <option value="De Hanami Sapphire (Kesambi)" data-price="1100000">De Hanami Sapphire (Kesambi) — Rp 1.100.000/malam</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-row two">
+              <label>Check-in <input type="date" id="checkIn" name="checkIn" required /></label>
+              <label>Check-out <input type="date" id="checkOut" name="checkOut" required /></label>
+            </div>
+            <div class="form-row two">
+              <label>Jumlah Unit <input type="number" id="roomCount" name="roomCount" min="1" max="3" value="1" required /></label>
+              <label>Jumlah Tamu <input type="number" id="guestCount" name="guestCount" min="1" max="20" value="8" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Nama Lengkap <input type="text" id="guestName" name="guestName" placeholder="Contoh: Dewi Lestari" required /></label>
+            </div>
+            <div class="form-row">
+              <label>Catatan Tambahan (Opsional) <textarea id="notes" name="notes" rows="2" placeholder="Contoh: Rombongan wisuda, bawa 2 mobil..."></textarea></label>
+            </div>
+            <button type="submit" class="btn-luxury">Kirim Reservasi ke WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="kicker">Our Branches</span>
+          <h2>3 Lokasi di Kota Cirebon</h2>
+          <p class="addr"><strong>1. Bondol:</strong> Jl. Bondol 1 No. 45, Harjamukti<br /><strong>2. Setrayasa:</strong> Jl. Setrayasa Raya No. 4, Kejaksan<br /><strong>3. Sapphire:</strong> Kawasan Kesambi, Kota Cirebon</p>
+          <a href="https://maps.google.com/?q=De+Hanami+Homestay+Bondol+Cirebon" target="_blank" rel="noopener" class="btn-outline-lux">Buka di Google Maps</a>
+        </div>
+        <div class="map-wrap">
+          <iframe title="Peta De Hanami Homestay Cirebon" src="https://www.google.com/maps?q=Jl.+Bondol+1+No.45,+Harjamukti,+Kota+Cirebon&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-crest">
+      <span class="crest-wordmark">DE HANAMI</span>
+      <span class="crest-sub">HOMESTAY CIREBON</span>
+    </div>
+    <nav class="footer-nav" aria-label="Navigasi footer">
+      <a href="#beranda">Beranda</a>
+      <a href="#kamar">Cabang</a>
+      <a href="#suasana">Suasana</a>
+      <a href="#reservasi">Reservasi</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <p class="footer-copy">&copy; 2026 De Hanami Homestay Cirebon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
